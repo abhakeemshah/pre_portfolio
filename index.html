@@ -25,23 +25,25 @@
     .track {
       display: flex;
       width: max-content;
-      animation: scroll 22s linear infinite;
+      animation: scroll 48s linear infinite;
     }
     .group {
       display: flex;
       flex: none;
       align-items: center;
-      gap: 7vw;
-      padding-right: 7vw;
+      gap: 2.5vw;
+      padding-right: 2.5vw;
     }
-    .phrase {
+    .word {
       flex: none;
       font-size: clamp(3rem, 10vw, 9rem);
       font-weight: 700;
       letter-spacing: -.065em;
       line-height: 1;
       white-space: nowrap;
+      text-shadow: 0 0 28px #ffffff18;
     }
+    .red { color: #ff3038; text-shadow: 0 0 34px #ff30384d; }
     @keyframes scroll {
       from { transform: translateX(0); }
       to { transform: translateX(-50%); }
@@ -56,16 +58,16 @@
   <main class="marquee" aria-label="Portfolio loading">
     <div class="track">
       <div class="group">
-        <span class="phrase">PORTFOLIO LOADING</span>
-        <span class="phrase" aria-hidden="true">PORTFOLIO LOADING</span>
-        <span class="phrase" aria-hidden="true">PORTFOLIO LOADING</span>
-        <span class="phrase" aria-hidden="true">PORTFOLIO LOADING</span>
+        <span class="word">PORTFOLIO</span>
+        <span class="word">LOADING</span>
+        <span class="word red" aria-hidden="true">PORTFOLIO</span>
+        <span class="word red" aria-hidden="true">LOADING</span>
       </div>
       <div class="group" aria-hidden="true">
-        <span class="phrase">PORTFOLIO LOADING</span>
-        <span class="phrase">PORTFOLIO LOADING</span>
-        <span class="phrase">PORTFOLIO LOADING</span>
-        <span class="phrase">PORTFOLIO LOADING</span>
+        <span class="word">PORTFOLIO</span>
+        <span class="word">LOADING</span>
+        <span class="word red">PORTFOLIO</span>
+        <span class="word red">LOADING</span>
       </div>
     </div>
   </main>
